@@ -1,8 +1,7 @@
-################################################################################
-#
-# Load packages required for standard workflows
-#
-################################################################################
+# Load package dependencies ----------------------------------------------------
+
+
+## Standard packages ----
 
 library(targets)
 library(tarchetypes)
@@ -15,4 +14,10 @@ library(tidyr)
 library(openxlsx)
 library(ggplot2)
 library(quarto)
+
+
+## Interface with Google Drive and Google Sheets ----
+
+library(googledrive)
+library(googlesheets4)
 
